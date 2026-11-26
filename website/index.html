@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>TruthLens — See beyond the headline</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/website/style.css?v=3" />
+  </head>
+  <body>
+    <div class="shell">
+      <section class="hero" id="home">
+        <nav class="nav">
+          <div class="logo">TruthLens<span>.</span></div>
+          <div class="navlinks">
+            <a href="#home" class="active">Home</a><a href="#verify">Verify</a
+            ><a href="#how">How it works</a>
+          </div>
+          <div class="nav-actions">
+            <button
+              class="outline"
+              onclick="
+                document
+                  .querySelector('#how')
+                  .scrollIntoView({ behavior: 'smooth' })
+              "
+            >
+              Explore</button
+            ><button
+              class="gold-btn"
+              onclick="
+                document
+                  .querySelector('#verify')
+                  .scrollIntoView({ behavior: 'smooth' })
+              "
+            >
+              Get Started
+            </button>
+          </div>
+        </nav>
+        <div class="hero-content">
+          <div class="hero-copy">
+            <div class="eyebrow">AI-powered fact checking</div>
+            <h1>See beyond<br /><strong>the headline.</strong></h1>
+            <p class="intro">
+              The truth deserves a closer look. Analyze news, articles and
+              videos with AI-powered claim verification and trusted evidence.
+            </p>
+            <div class="cta-row">
+              <button
+                class="black-btn"
+                onclick="
+                  document
+                    .querySelector('#verify')
+                    .scrollIntoView({ behavior: 'smooth' })
+                "
+              >
+                <span class="circle">↗</span>Verify Now</button
+              ><a class="sub-link" href="#how">Discover how it works ↗</a>
+            </div>
+          </div>
+          <div class="hero-art">
+            <div class="orb"><div class="orb-icon">◈</div></div>
+            <div class="float-chip chip-one">
+              ✦ Evidence-first analysis<small>Built to question claims</small>
+            </div>
+            <div class="float-chip chip-two">
+              ◎ Multiple input modes<small>Text · Links · Video</small>
+            </div>
+            <div class="spark a"></div>
+            <div class="spark b"></div>
+            <div class="spark c"></div>
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <div class="tiny-info">
+            <div class="mini">◉</div>
+            <div>
+              <strong>Look closer. Think clearer.</strong
+              ><small>Evidence over assumptions →</small>
+            </div>
+          </div>
+          <div class="bottom-panel">
+            <div>
+              <small>YOUR NEXT STEP</small><br /><strong
+                >Question what you read.</strong
+              >
+            </div>
+            <span class="pill">Start ↗</span>
+          </div>
+        </div>
+      </section>
+      <section class="main" id="verify">
+        <div class="eyebrow">TruthLens verification studio</div>
+        <h2 class="section-heading">
+          Question it. <span style="font-weight: 300">Verify it.</span>
+        </h2>
+        <p class="section-intro">
+          Paste a claim, enter a news URL, or upload a video. TruthLens checks
+          extracted claims against retrieved sources and shows what the evidence
+          does—and doesn't—establish.
+        </p>
+        <div class="verify-layout">
+          <div class="verify-card">
+            <div class="card-heading">
+              <span class="section-index">01 / INPUT</span
+              ><span class="secure-note">◉ LIVE ANALYSIS</span>
+            </div>
+            <div class="tabs">
+              <button class="tab active" data-mode="text">✎ Text</button
+              ><button class="tab" data-mode="url">↗ Article URL</button
+              ><button class="tab" data-mode="video">▷ Video</button>
+            </div>
+            <div id="text-pane">
+              <label class="field-label" for="claim"
+                >What would you like to verify?</label
+              ><textarea
+                id="claim"
+                rows="8"
+                placeholder="Paste a news claim, social media post or article excerpt here..."
+              ></textarea>
+            </div>
+            <div id="url-pane" class="hidden">
+              <label class="field-label" for="article-url">Article URL</label
+              ><input
+                class="url-input"
+                id="article-url"
+                type="url"
+                placeholder="https://example.com/news/article"
+              />
+            </div>
+            <div id="video-pane" class="hidden">
+              <label class="field-label">Upload a video</label
+              ><label class="upload-zone" for="video-file"
+                ><span class="upload-symbol">↑</span
+                ><strong>Drop your video here</strong
+                ><span class="upload-subtitle">or click to browse files</span
+                ><span id="file-label" class="file-meta"
+                  >MP4, MOV, MKV or WEBM · Up to 100 MB</span
+                ><input
+                  type="file"
+                  id="video-file"
+                  accept=".mp4,.mov,.mkv,.webm,video/*"
+              /></label>
+            </div>
+            <div class="action-row">
+              <span class="hint">Evidence-based, not a guarantee of truth</span
+              ><button id="analyze-btn" class="submit">
+                Analyze content ↗
+              </button>
+            </div>
+            <div id="error" class="error hidden"></div>
+          </div>
+          <div class="results-card" id="results">
+            <div class="card-heading">
+              <span class="section-index">02 / INTELLIGENCE REPORT</span
+              ><span class="secure-note">EVIDENCE-LED</span>
+            </div>
+            <div class="result-head">
+              <h3>Analysis report</h3>
+              <span class="status" id="status">AWAITING INPUT</span>
+            </div>
+            <div id="result-placeholder" class="result-placeholder">
+              <div class="glyph">◎</div>
+              <strong>Your insights will appear here</strong>
+              <p>
+                Choose an input type and start verification to see
+                claim-by-claim results and supporting sources.
+              </p>
+            </div>
+            <div id="result-body" class="result-body hidden"></div>
+          </div>
+        </div>
+      </section>
+      <section class="how" id="how">
+        <div class="eyebrow">Inside the process</div>
+        <h2 class="section-heading">
+          Designed to <span style="font-weight: 300">look deeper.</span>
+        </h2>
+        <p class="section-intro">
+          An explainable workflow that distinguishes a machine-learning
+          prediction from evidence-based verification.
+        </p>
+        <div class="steps">
+          <div class="step">
+            <div class="num">01</div>
+            <h3>Submit content</h3>
+            <p>
+              Provide text, a news article URL, or a video. Video audio is
+              transcribed for analysis.
+            </p>
+          </div>
+          <div class="step">
+            <div class="num">02</div>
+            <h3>Examine claims</h3>
+            <p>
+              TruthLens extracts candidate claims and retrieves related material
+              from trusted publishers and fact-checking sources.
+            </p>
+          </div>
+          <div class="step">
+            <div class="num">03</div>
+            <h3>Explore evidence</h3>
+            <p>
+              Review individual verdicts, source links and model classification.
+              Unverified means evidence is insufficient—not that a claim is
+              false.
+            </p>
+          </div>
+        </div>
+      </section>
+      <footer class="footer">
+        <div class="logo">TruthLens<span>.</span></div>
+        <small>Evidence first. Always think critically.</small
+        ><small>AI-assisted verification · Educational project</small>
+      </footer>
+    </div>
+    <script src="/website/script.js?v=3" defer></script>
+  </body>
+</html>

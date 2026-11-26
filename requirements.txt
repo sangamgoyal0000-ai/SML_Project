@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+torch
+transformers
+sentencepiece
+protobuf
+ddgs
+feedparser
+requests
+streamlit
+ipykernel
+jupyter

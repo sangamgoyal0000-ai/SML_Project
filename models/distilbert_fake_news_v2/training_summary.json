@@ -1,0 +1,19 @@
+{
+  "training_metrics": {
+    "train_runtime": 13078.759,
+    "train_samples_per_second": 7.444,
+    "train_steps_per_second": 0.465,
+    "total_flos": 6447486344234496.0,
+    "train_loss": 0.21673782726592467,
+    "epoch": 2.0
+  },
+  "best_checkpoint": "C:\\Users\\Sanjay Goyal\\OneDrive\\Desktop\\SML PROJECT\\models\\distilbert_v2_checkpoints_20261124_154043\\checkpoint-6086",
+  "best_validation_macro_f1": 0.9916736637561396,
+  "max_length": 256,
+  "seed": 42,
+  "split_sizes": {
+    "train": 48678,
+    "val": 6099,
+    "test": 6096
+  }
+}

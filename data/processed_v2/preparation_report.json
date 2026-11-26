@@ -1,0 +1,30 @@
+{
+  "original_counts": {
+    "test": 6173,
+    "val": 6173,
+    "train": 49382
+  },
+  "matched_counts": {
+    "test": 6173,
+    "val": 6173,
+    "train": 49382
+  },
+  "eligible_counts": {
+    "test": 6111,
+    "val": 6126,
+    "train": 48901
+  },
+  "conflicting_group_rows_removed": 4,
+  "duplicate_group_rows_removed": 261,
+  "ambiguous_raw_keys": 0,
+  "final_counts": {
+    "test": 6096,
+    "val": 6099,
+    "train": 48678
+  },
+  "cross_split_key_overlap": 0,
+  "label_mapping": {
+    "0": "REAL",
+    "1": "FAKE"
+  }
+}

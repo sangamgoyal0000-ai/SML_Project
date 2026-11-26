@@ -1,0 +1,247 @@
+{
+  "training": {
+    "training_metrics": {
+      "train_runtime": 13078.759,
+      "train_samples_per_second": 7.444,
+      "train_steps_per_second": 0.465,
+      "total_flos": 6447486344234496.0,
+      "train_loss": 0.21673782726592467,
+      "epoch": 2.0
+    },
+    "best_checkpoint": "C:\\Users\\Sanjay Goyal\\OneDrive\\Desktop\\SML PROJECT\\models\\distilbert_v2_checkpoints_20261124_154043\\checkpoint-6086",
+    "best_validation_macro_f1": 0.9916736637561396,
+    "max_length": 256,
+    "seed": 42,
+    "split_sizes": {
+      "train": 48678,
+      "val": 6099,
+      "test": 6096
+    }
+  },
+  "v1": {
+    "article_original": {
+      "n": 6096,
+      "accuracy": 0.9939304461942258,
+      "macro_precision": 0.9939398463110141,
+      "macro_recall": 0.9937393920982007,
+      "macro_f1": 0.9938389201808389,
+      "confusion_matrix": [
+        [
+          3401,
+          16
+        ],
+        [
+          21,
+          2658
+        ]
+      ],
+      "by_source": {
+        "isot": {
+          "n": 3764,
+          "accuracy": 0.997874601487779
+        },
+        "welfake": {
+          "n": 2332,
+          "accuracy": 0.9875643224699828
+        }
+      },
+      "seconds": 171.86018109999713
+    },
+    "article_cleaned": {
+      "n": 6096,
+      "accuracy": 0.9714566929133859,
+      "macro_precision": 0.9695891385603524,
+      "macro_recall": 0.9736925673981716,
+      "macro_f1": 0.9711718058225829,
+      "confusion_matrix": [
+        [
+          3264,
+          153
+        ],
+        [
+          21,
+          2658
+        ]
+      ],
+      "by_source": {
+        "isot": {
+          "n": 3764,
+          "accuracy": 0.9614771519659936
+        },
+        "welfake": {
+          "n": 2332,
+          "accuracy": 0.9875643224699828
+        }
+      },
+      "seconds": 173.58724940000684
+    },
+    "article_first15_cleaned": {
+      "n": 6096,
+      "accuracy": 0.8403871391076115,
+      "macro_precision": 0.8474594963279329,
+      "macro_recall": 0.8503679153799542,
+      "macro_f1": 0.8403199992160577,
+      "confusion_matrix": [
+        [
+          2624,
+          793
+        ],
+        [
+          180,
+          2499
+        ]
+      ],
+      "by_source": {
+        "isot": {
+          "n": 3764,
+          "accuracy": 0.8262486716259299
+        },
+        "welfake": {
+          "n": 2332,
+          "accuracy": 0.8632075471698113
+        }
+      },
+      "seconds": 8.896977099997457
+    },
+    "liar_official_test_binary": {
+      "n": 1016,
+      "accuracy": 0.5413385826771654,
+      "macro_precision": 0.5556011556898024,
+      "macro_recall": 0.5529715358148264,
+      "macro_f1": 0.539023554336989,
+      "confusion_matrix": [
+        [
+          311,
+          149
+        ],
+        [
+          317,
+          239
+        ]
+      ],
+      "by_source": {
+        "liar_test": {
+          "n": 1016,
+          "accuracy": 0.5413385826771654
+        }
+      },
+      "seconds": 1.8594240000093123
+    }
+  },
+  "v2": {
+    "article_original": {
+      "n": 6096,
+      "accuracy": 0.993766404199475,
+      "macro_precision": 0.994088838987883,
+      "macro_recall": 0.9932705879731177,
+      "macro_f1": 0.9936685105814,
+      "confusion_matrix": [
+        [
+          3408,
+          9
+        ],
+        [
+          29,
+          2650
+        ]
+      ],
+      "by_source": {
+        "isot": {
+          "n": 3764,
+          "accuracy": 0.9970775770456961
+        },
+        "welfake": {
+          "n": 2332,
+          "accuracy": 0.9884219554030875
+        }
+      },
+      "seconds": 67.0776188000018
+    },
+    "article_cleaned": {
+      "n": 6096,
+      "accuracy": 0.993766404199475,
+      "macro_precision": 0.994088838987883,
+      "macro_recall": 0.9932705879731177,
+      "macro_f1": 0.9936685105814,
+      "confusion_matrix": [
+        [
+          3408,
+          9
+        ],
+        [
+          29,
+          2650
+        ]
+      ],
+      "by_source": {
+        "isot": {
+          "n": 3764,
+          "accuracy": 0.9970775770456961
+        },
+        "welfake": {
+          "n": 2332,
+          "accuracy": 0.9884219554030875
+        }
+      },
+      "seconds": 70.7275163000013
+    },
+    "article_first15_cleaned": {
+      "n": 6096,
+      "accuracy": 0.8810695538057742,
+      "macro_precision": 0.8846614021977187,
+      "macro_recall": 0.8895593503400592,
+      "macro_f1": 0.8809014848913768,
+      "confusion_matrix": [
+        [
+          2800,
+          617
+        ],
+        [
+          108,
+          2571
+        ]
+      ],
+      "by_source": {
+        "isot": {
+          "n": 3764,
+          "accuracy": 0.9149840595111584
+        },
+        "welfake": {
+          "n": 2332,
+          "accuracy": 0.8263293310463122
+        }
+      },
+      "seconds": 9.626359800007776
+    },
+    "liar_official_test_binary": {
+      "n": 1016,
+      "accuracy": 0.5639763779527559,
+      "macro_precision": 0.5662511891587552,
+      "macro_recall": 0.5667109790428526,
+      "macro_f1": 0.5637122188069184,
+      "confusion_matrix": [
+        [
+          274,
+          186
+        ],
+        [
+          257,
+          299
+        ]
+      ],
+      "by_source": {
+        "liar_test": {
+          "n": 1016,
+          "accuracy": 0.5639763779527559
+        }
+      },
+      "seconds": 1.9924379000003682
+    }
+  },
+  "notes": [
+    "Both models evaluated on identical rows and max_length=256.",
+    "Retained article rows come from original test split; near-duplicate risk remains.",
+    "LIAR is a binary-mapped diagnostic, not factual verification.",
+    "No automatic deployment; current V1 untouched."
+  ]
+}
